@@ -1,0 +1,79 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Value: true
+      Cell Size: 0.05
+      Plane Cell Count: 20
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Value: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Value: false
+    - Class: rviz_default_plugins/Marker
+      Name: Model Mesh
+      Value: true
+      Topic:
+        Value: /model_mesh
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Viewpoints
+      Value: true
+      Topic:
+        Value: /viewpoint_markers
+    - Class: rviz_default_plugins/PoseArray
+      Name: Camera Targets
+      Value: true
+      Topic:
+        Value: /camera_target_poses
+      Shape:
+        Value: Axes
+      Axes Length: 0.02
+      Axes Radius: 0.003
+    - Class: moveit_rviz_plugin/MotionPlanning
+      Name: MotionPlanning
+      Move Group Namespace: ""
+      Planning Request:
+        Planning Group: arm_group
+        Interactive Marker Size: 0
+      Planned Path:
+        Loop Animation: false
+        State Display Time: 0.05 s
+        Trajectory Topic: display_planned_path
+      Planning Scene Topic: monitored_planning_scene
+      Robot Description: robot_description
+      Scene Robot:
+        Robot Alpha: 0.0
+      Value: true
+  Global Options:
+    Background Color: 35; 35; 40
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.5
+      Focal Point:
+        X: 0.0
+        Y: 0.20
+        Z: 0.05
+      Name: Current View
+      Pitch: 0.5
+      Yaw: 0.8
+Window Geometry:
+  Displays:
+    collapsed: true
+  Height: 720
+  Hide Left Dock: true
+  Hide Right Dock: true
+  Width: 960
